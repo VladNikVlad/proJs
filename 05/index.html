@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+            let cryptoWallet =  {
+                name: "Lev",
+                bitcoin: { 
+                    name: "bitcoin",
+                    saleRateNB: 2491070,
+                    purchaseRateNB:2491070,
+                    coin: 100,
+                    logo: "<img src='img/image.png' width='152' height='152'/>",
+                },
+                ethereum: { 
+                    name: "Ethereum",
+                    saleRateNB: 2.491070,
+                    purchaseRateNB:2.491070,
+                    coin: 100,
+                    logo: "<img src='img/image.png' width='152' height='38'/>",
+                },
+                stellar : { 
+                    name: "Stellar ",
+                    saleRateNB: 249.1070,
+                    purchaseRateNB:249.1070,
+                    coin: 100,
+                    logo: "<img src='img/image.png' width='152' height='38'/>",
+                },
+
+                infoCoinsByName: function (nameCoin){
+                    if (typeof nameCoin !== "string" || nameCoin.trim() === "") {
+                        return document.write("<p> немає данних");
+                    }
+
+                    let gr = (this[nameCoin].coin * this[nameCoin].saleRateNB).toFixed(2);
+
+                    document.write("<p> Доброго дня, " + this.name + "! На вашому балансі " + this[nameCoin].name + this[nameCoin].logo + " залишилося " + this[nameCoin].coin + " монет, якщо ви сьогодні продасте їх те, отримаєте " + gr + "грн. </p> ");
+                } 
+            } 
+    </script>
+</body>
+</html>

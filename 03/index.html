@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       let numberWeek = parseInt(prompt("введіть день тижня цифрою від 1 до 7"));
+
+       function getDay(day){
+            if (!Number.isFinite(day) || day > 7 || day < 1 || 
+            day === NaN || day == undefined){
+                return alert("не вірно вказаний день")
+            }
+
+            switch (day) {
+                case 1:
+                    alert("понеділок");
+                    break;
+
+                case 2:
+                   alert("вівторок");
+                    break;
+
+                case 3:
+                   alert("середа");
+                    break; 
+
+                case 4:
+                   alert("четвер");
+                    break; 
+
+                case 5:
+                   alert("п'ятниця");
+                    break; 
+
+                case 6:
+                   alert("суботв");
+                    break; 
+
+                case 7:
+                   alert("Неділя");
+                    break; 
+            }
+       }
+
+    //    getDay(numberWeek);
+
+    //    let a = 'var_text_hello';
+    //    let b = a.split("_");
+    //    let c = "";
+
+    //    b.forEach(value => {
+    //         c += value.charAt(0).toUpperCase() + value.slice(1);
+    //     })
+        
+    //     alert(c);
+
+
+       let ar = new Array(10);
+       for (let i = 0; i < ar.length; i++){
+            ar[i] = "xxxxxxxxxx";
+       }
+
+       alert(ar)
+
+    </script>
+</body>
+</html>
