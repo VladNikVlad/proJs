@@ -1,0 +1,51 @@
+ .success {
+     border: 2px solid green;
+ }
+
+ .error {
+     border: 2px solid red;
+ }
+
+
+
+ input {
+     outline: none;
+     width: 50%;
+     margin-bottom: 1rem;
+     font-size: 25px;
+     font-weight: bold;
+ }
+
+ .focus {
+     border: 2px dashed purple;
+ }
+
+ .blur {
+     border: 2px solid red;
+ }
+
+ .change {
+     border: 2px solid green;
+ }
+
+ #userPhone {
+     background-size: 25px;
+     background-repeat: no-repeat;
+     background-position: 95%;
+ }
+
+ .kyivstar {
+     background-image: url("../img/kyivstar.png");
+ }
+
+ .input-error {
+  background-image: url("data:image/svg+xml;utf8,\<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'> <text y='13' font-size='10'>❌</text> </svg>");
+  background-repeat: no-repeat;
+  background-position: 95%;
+}
+
+.input-success {
+  background-image: url("data:image/svg+xml;utf8,\<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'> <text y='13' font-size='10'>✅</text> </svg>");
+  background-repeat: no-repeat;
+  background-position: 95%;
+}
