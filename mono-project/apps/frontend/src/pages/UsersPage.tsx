@@ -36,7 +36,7 @@ export const UsersPage = () => {
         <ul>
           {users.map((user, index) => (
             <li key={index}>
-              <strong>{user.email}</strong> — {user.password}
+              <strong>{user.email}</strong>
             </li>
           ))}
         </ul>

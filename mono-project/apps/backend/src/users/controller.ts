@@ -1,6 +1,6 @@
-import { Body, Controller, Get, Post } from '@nestjs/common';
+import { Body, Controller, Param, Get, Post } from '@nestjs/common';
 import { UsersService } from './service';
-import type { User } from './service';
+import type { User } from './interface/user.interface';
 
 @Controller('api/users')
 export class UsersController {
@@ -9,6 +9,11 @@ export class UsersController {
   @Get()
   getAll() {
     return this.usersService.findAll();
+  }
+
+  @Get('/:id')
+  getById(@Param('id') id: string) {
+    return this.usersService.findById(Number(id));
   }
 
   @Post()
